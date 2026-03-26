@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>K. Sri Vaishnavi | CSE Student & AI/ML Enthusiast</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800;900&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="70">
+
+<!-- ══════════ NAVBAR ══════════ -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#home"><i class="bi bi-stars me-1"></i>Sri Vaishnavi</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+      <i class="bi bi-grid-3x3-gap-fill" style="color:var(--rose-lt);font-size:1.2rem;"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="#home"><i class="bi bi-house me-1"></i>Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about"><i class="bi bi-person me-1"></i>About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills"><i class="bi bi-cpu me-1"></i>Skills</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"><i class="bi bi-grid me-1"></i>Portfolio</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#projects"><i class="bi bi-folder2 me-2"></i>Projects</a></li>
+            <li><a class="dropdown-item" href="#experience"><i class="bi bi-mortarboard me-2"></i>Education</a></li>
+            <li><hr class="dropdown-divider border-secondary"></li>
+            <li><a class="dropdown-item" href="#gallery"><i class="bi bi-images me-2"></i>Gallery</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#interactive"><i class="bi bi-chat-dots me-1"></i>FAQs</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact"><i class="bi bi-envelope me-1"></i>Contact</a></li>
+        <li class="nav-item ms-lg-2"><a class="btn btn-rose btn-sm px-4" href="#contact"><i class="bi bi-send-fill me-1"></i>Hire Me</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ══════════ HERO ══════════ -->
+<section id="home">
+  <div class="container py-5">
+    <div class="row align-items-center g-5">
+
+      <!-- LEFT -->
+      <div class="col-12 col-lg-6 order-2 order-lg-1 fade-up">
+        <div class="hero-tag"><span class="dot"></span>Open to Internships &amp; Opportunities</div>
+        <div class="hero-name">
+          <div class="first">K. Sri</div>
+          <div class="last">Vaishnavi</div>
+        </div>
+        <div class="hero-role"><i class="bi bi-mortarboard-fill me-2" style="color:var(--rose)"></i>CSE B.Tech · 2nd Year Student</div>
+        <p class="hero-sub">Passionate about <strong style="color:var(--rose-lt)">Web Development</strong> and <strong style="color:var(--violet-lt)">Artificial Intelligence / Machine Learning</strong>. Building real-world skills, one project at a time. 🚀</p>
+        <div class="d-flex flex-wrap gap-3 mb-4">
+          <a href="#projects" class="btn btn-rose"><i class="bi bi-folder2-open me-2"></i>My Projects</a>
+          <a href="#contact" class="btn btn-outline-rose"><i class="bi bi-envelope me-2"></i>Contact Me</a>
+          <button class="btn btn-outline-rose" data-bs-toggle="tooltip" data-bs-placement="top" title="Download my Resume PDF"><i class="bi bi-download me-2"></i>Resume</button>
+        </div>
+        <!-- d-none d-md-block — visible only on md+ -->
+        <div class="d-none d-md-block">
+          <span class="sk-badge sk-r"><i class="bi bi-code-slash me-1"></i>Web Dev</span>
+          <span class="sk-badge sk-v"><i class="bi bi-robot me-1"></i>AI / ML</span>
+          <span class="sk-badge sk-t"><i class="bi bi-filetype-py me-1"></i>Python</span>
+          <span class="sk-badge sk-r"><i class="bi bi-bootstrap me-1"></i>Bootstrap</span>
+        </div>
+      </div>
+
+      <!-- RIGHT — AVATAR -->
+      <div class="col-12 col-lg-6 order-1 order-lg-2 d-flex justify-content-center fade-up">
+        <div class="avatar-wrap">
+          <div class="float-chip top"><i class="bi bi-cpu me-1 text-warning"></i>AI Enthusiast</div>
+          <div class="float-chip mid"><i class="bi bi-code me-1" style="color:var(--teal)"></i>Web Dev</div>
+          <div class="float-chip bot"><i class="bi bi-mortarboard me-1" style="color:var(--violet-lt)"></i>B.Tech CSE</div>
+          <div class="avatar-outer">
+            <div class="avatar-img">
+              <!--
+                ╔══════════════════════════════════════════════╗
+                ║  TO ADD YOUR PHOTO — replace the span below  ║
+                ║  with:                                        ║
+                ║  <img src="images/photo.jpg"                 ║
+                ║       alt="K. Sri Vaishnavi"                 ║
+                ║       class="img-fluid">                     ║
+                ╚══════════════════════════════════════════════╝
+              -->
+              <span style="font-size:6.5rem;user-select:none;">👩‍💻</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════ ABOUT ══════════ -->
+<section id="about">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+
+      <!-- Stats — nested grid demo -->
+      <div class="col-12 col-md-5 fade-up">
+        <div class="row g-3">
+          <div class="col-6"><div class="stat-box"><div class="num">2nd</div><div class="small mt-1" style="color:var(--muted)">Year B.Tech</div></div></div>
+          <div class="col-6"><div class="stat-box"><div class="num">CSE</div><div class="small mt-1" style="color:var(--muted)">Branch</div></div></div>
+          <div class="col-6"><div class="stat-box"><div class="num">5+</div><div class="small mt-1" style="color:var(--muted)">Mini Projects</div></div></div>
+          <div class="col-6"><div class="stat-box"><div class="num">AI</div><div class="small mt-1" style="color:var(--muted)">Core Interest</div></div></div>
+          <!-- nested grid inside -->
+          <div class="col-12">
+            <div class="row g-2">
+              <div class="col-4"><div class="text-center p-2 rounded" style="background:rgba(244,63,138,.1);font-size:.75rem;"><i class="bi bi-globe2 d-block fs-5 mb-1" style="color:var(--rose)"></i>Web</div></div>
+              <div class="col-4"><div class="text-center p-2 rounded" style="background:rgba(139,92,246,.1);font-size:.75rem;"><i class="bi bi-robot d-block fs-5 mb-1" style="color:var(--violet-lt)"></i>AI/ML</div></div>
+              <div class="col-4"><div class="text-center p-2 rounded" style="background:rgba(45,212,191,.1);font-size:.75rem;"><i class="bi bi-code-slash d-block fs-5 mb-1" style="color:var(--teal)"></i>Code</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Text -->
+      <div class="col-12 col-md-7 fade-up">
+        <div class="chip">Who I Am</div>
+        <h2 class="sec-title">Turning Curiosity<br>Into Code</h2>
+        <div class="divider"></div>
+        <div class="about-card mb-4">
+          <p class="mb-3" style="color:var(--muted);line-height:1.9;">Hi! I'm <strong style="color:var(--rose-lt)">K. Sri Vaishnavi</strong>, a 2nd-year <strong style="color:var(--violet-lt)">Computer Science &amp; Engineering</strong> student with a deep passion for Web Development and Artificial Intelligence &amp; Machine Learning.</p>
+          <p style="color:var(--muted);line-height:1.9;margin:0;">I enjoy building interactive web applications, exploring ML algorithms, and solving real-world problems with data. My goal is to bridge beautiful UIs with intelligent backend systems.</p>
+        </div>
+        <!-- Alert -->
+        <div class="alert alert-rose d-flex align-items-center gap-3 mb-3" role="alert">
+          <i class="bi bi-star-fill fs-5 flex-shrink-0"></i>
+          <div class="small">Currently looking for <strong>internship opportunities</strong> in Web Dev or AI/ML!</div>
+        </div>
+        <!-- List group -->
+        <ul class="list-group list-group-flush rounded overflow-hidden">
+          <li class="list-group-item d-flex justify-content-between align-items-center py-3"><span><i class="bi bi-geo-alt-fill me-2" style="color:var(--rose)"></i>Location</span><strong>Andhra Pradesh, India</strong></li>
+          <li class="list-group-item d-flex justify-content-between align-items-center py-3"><span><i class="bi bi-mortarboard-fill me-2" style="color:var(--violet-lt)"></i>Degree</span><strong>B.Tech CSE — 2nd Year</strong></li>
+          <li class="list-group-item d-flex justify-content-between align-items-center py-3"><span><i class="bi bi-heart-fill me-2" style="color:var(--rose)"></i>Interests</span><span><span class="sk-badge sk-r" style="font-size:.7rem">AI/ML</span><span class="sk-badge sk-v" style="font-size:.7rem">Web Dev</span></span></li>
+          <li class="list-group-item d-flex justify-content-between align-items-center py-3"><span><i class="bi bi-envelope-fill me-2" style="color:var(--teal)"></i>Email</span><strong>srivaishnavi@example.com</strong></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════ SKILLS ══════════ -->
+<section id="skills">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <div class="chip">Expertise</div>
+      <h2 class="sec-title">My Skills</h2>
+      <div class="divider mx-auto"></div>
+    </div>
+    <div class="row g-5">
+      <!-- Progress bars -->
+      <div class="col-12 col-md-6 fade-up">
+        <h5 class="mb-4" style="color:var(--rose-lt);font-weight:700;"><i class="bi bi-bar-chart-fill me-2"></i>Proficiency Levels</h5>
+        <div class="skill-label"><span>HTML / CSS</span><span>80%</span></div>
+        <div class="progress"><div class="progress-bar" data-width="80" style="width:0"></div></div>
+        <div class="skill-label"><span>JavaScript</span><span>65%</span></div>
+        <div class="progress"><div class="progress-bar" data-width="65" style="width:0"></div></div>
+        <div class="skill-label"><span>Python</span><span>75%</span></div>
+        <div class="progress"><div class="progress-bar" data-width="75" style="width:0"></div></div>
+        <div class="skill-label"><span>Bootstrap 5</span><span>78%</span></div>
+        <div class="progress"><div class="progress-bar" data-width="78" style="width:0"></div></div>
+        <div class="skill-label"><span>Machine Learning (Basics)</span><span>55%</span></div>
+        <div class="progress"><div class="progress-bar" data-width="55" style="width:0"></div></div>
+        <div class="skill-label"><span>Data Analysis (Pandas/NumPy)</span><span>60%</span></div>
+        <div class="progress"><div class="progress-bar" data-width="60" style="width:0"></div></div>
+        <!-- stacked -->
+        <div class="mt-2">
+          <div class="small fw-bold mb-2" style="color:var(--muted)">Overall Learning Mix</div>
+          <div class="progress">
+            <div class="progress-bar" style="width:45%;background:linear-gradient(90deg,var(--rose),#be185d)"></div>
+            <div class="progress-bar" style="width:30%;background:linear-gradient(90deg,var(--violet),#7c3aed)"></div>
+            <div class="progress-bar" style="width:15%;background:var(--teal)"></div>
+          </div>
+          <div class="d-flex gap-3 mt-1" style="font-size:.75rem;color:var(--muted)">
+            <span><i class="bi bi-circle-fill me-1" style="color:var(--rose)"></i>Web Dev 45%</span>
+            <span><i class="bi bi-circle-fill me-1" style="color:var(--violet)"></i>AI/ML 30%</span>
+            <span><i class="bi bi-circle-fill me-1" style="color:var(--teal)"></i>DSA 15%</span>
+          </div>
+        </div>
+      </div>
+      <!-- Badges -->
+      <div class="col-12 col-md-6 fade-up">
+        <h5 class="mb-4" style="color:var(--rose-lt);font-weight:700;"><i class="bi bi-tags-fill me-2"></i>Technologies &amp; Tools</h5>
+        <div class="mb-4">
+          <div class="small fw-bold mb-2 text-uppercase" style="letter-spacing:1.5px;color:var(--muted)">🌐 Web Development</div>
+          <span class="sk-badge sk-r">HTML5</span><span class="sk-badge sk-r">CSS3</span><span class="sk-badge sk-r">JavaScript</span><span class="sk-badge sk-r">Bootstrap 5</span><span class="sk-badge sk-r">Responsive Design</span><span class="sk-badge sk-r">jQuery</span>
+        </div>
+        <div class="mb-4">
+          <div class="small fw-bold mb-2 text-uppercase" style="letter-spacing:1.5px;color:var(--muted)">🤖 AI / ML</div>
+          <span class="sk-badge sk-v">Python</span><span class="sk-badge sk-v">NumPy</span><span class="sk-badge sk-v">Pandas</span><span class="sk-badge sk-v">Scikit-Learn</span><span class="sk-badge sk-v">Matplotlib</span><span class="sk-badge sk-v">Jupyter Notebook</span><span class="sk-badge sk-v">TensorFlow (Basics)</span>
+        </div>
+        <div class="mb-4">
+          <div class="small fw-bold mb-2 text-uppercase" style="letter-spacing:1.5px;color:var(--muted)">⚙️ Core CS</div>
+          <span class="sk-badge sk-t">C / C++</span><span class="sk-badge sk-t">Data Structures</span><span class="sk-badge sk-t">Algorithms</span><span class="sk-badge sk-t">DBMS</span><span class="sk-badge sk-t">SQL</span><span class="sk-badge sk-t">OOP</span>
+        </div>
+        <div>
+          <div class="small fw-bold mb-2 text-uppercase" style="letter-spacing:1.5px;color:var(--muted)">🛠 Tools</div>
+          <span class="sk-badge sk-r">VS Code</span><span class="sk-badge sk-r">Git / GitHub</span><span class="sk-badge sk-r">Figma (Basics)</span><span class="sk-badge sk-r">Google Colab</span>
+        </div>
+        <div class="mt-4 d-flex flex-wrap gap-2">
+          <button class="btn btn-rose btn-sm" data-bs-toggle="popover" data-bs-title="🎓 Certifications" data-bs-content="Python for Everybody (Coursera) · Web Dev Bootcamp (Udemy) · AI For Everyone (Coursera)" data-bs-trigger="click"><i class="bi bi-patch-check-fill me-1"></i>Certifications</button>
+          <button class="btn btn-outline-rose btn-sm" data-bs-toggle="tooltip" title="Always learning something new every day!"><i class="bi bi-book-fill me-1"></i>Currently Learning</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════ PROJECTS ══════════ -->
+<section id="projects">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <div class="chip">Portfolio</div>
+      <h2 class="sec-title">My Projects</h2>
+      <div class="divider mx-auto"></div>
+    </div>
+    <div class="alert alert-teal alert-dismissible fade show d-flex align-items-center gap-2 mb-4" role="alert">
+      <i class="bi bi-info-circle-fill fs-5 flex-shrink-0"></i>
+      <div class="small">Click any project card to view full details and tech stack.</div>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="alert"></button>
+    </div>
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-12 col-md-6 col-lg-4 fade-up">
+        <div class="proj-card" data-bs-toggle="modal" data-bs-target="#projModal" data-title="Personal Portfolio Website" data-icon="🌐" data-desc="A fully responsive personal portfolio website built using HTML, CSS, Bootstrap 5, and jQuery. Showcases all skills, projects, and contact details with smooth animations." data-tech="HTML5, CSS3, Bootstrap 5, jQuery, JavaScript">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#2a0a2e,#1a0f3c)">🌐</div>
+          <div class="card-body p-3">
+            <span class="sk-badge sk-r mb-2" style="font-size:.68rem">Web Dev</span>
+            <div class="proj-title">Portfolio Website</div>
+            <p style="color:var(--muted);font-size:.84rem;line-height:1.7">Fully responsive portfolio with Bootstrap 5, animations &amp; jQuery interaction.</p>
+            <div class="mt-2"><span class="sk-badge sk-r" style="font-size:.68rem">HTML</span><span class="sk-badge sk-r" style="font-size:.68rem">CSS</span><span class="sk-badge sk-r" style="font-size:.68rem">Bootstrap</span></div>
+          </div>
+          <div class="px-3 pb-3"><small style="color:var(--rose-lt)"><i class="bi bi-eye me-1"></i>Click for details</small></div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-md-6 col-lg-4 fade-up">
+        <div class="proj-card" data-bs-toggle="modal" data-bs-target="#projModal" data-title="Student Result Predictor" data-icon="🤖" data-desc="An ML model that predicts student academic performance based on study hours, attendance, and past grades using Linear Regression and Decision Tree algorithms." data-tech="Python, Pandas, Scikit-Learn, Matplotlib, Jupyter Notebook">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#0f0a2e,#1a0f3c)">🤖</div>
+          <div class="card-body p-3">
+            <span class="sk-badge sk-v mb-2" style="font-size:.68rem">AI / ML</span>
+            <div class="proj-title">Student Result Predictor</div>
+            <p style="color:var(--muted);font-size:.84rem;line-height:1.7">ML model predicting academic performance using Regression &amp; Decision Trees.</p>
+            <div class="mt-2"><span class="sk-badge sk-v" style="font-size:.68rem">Python</span><span class="sk-badge sk-v" style="font-size:.68rem">Scikit-Learn</span><span class="sk-badge sk-v" style="font-size:.68rem">Pandas</span></div>
+          </div>
+          <div class="px-3 pb-3"><small style="color:var(--rose-lt)"><i class="bi bi-eye me-1"></i>Click for details</small></div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-md-6 col-lg-4 fade-up">
+        <div class="proj-card" data-bs-toggle="modal" data-bs-target="#projModal" data-title="To-Do List App" data-icon="📝" data-desc="A dynamic task manager built with JavaScript and jQuery. Features task creation, deletion, priority tagging, and localStorage persistence." data-tech="HTML, CSS, JavaScript, jQuery">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#0a2e1a,#0a1f30)">📝</div>
+          <div class="card-body p-3">
+            <span class="sk-badge sk-t mb-2" style="font-size:.68rem">JavaScript</span>
+            <div class="proj-title">To-Do List App</div>
+            <p style="color:var(--muted);font-size:.84rem;line-height:1.7">Interactive task manager with jQuery events and local storage.</p>
+            <div class="mt-2"><span class="sk-badge sk-t" style="font-size:.68rem">JavaScript</span><span class="sk-badge sk-t" style="font-size:.68rem">jQuery</span><span class="sk-badge sk-t" style="font-size:.68rem">CSS3</span></div>
+          </div>
+          <div class="px-3 pb-3"><small style="color:var(--rose-lt)"><i class="bi bi-eye me-1"></i>Click for details</small></div>
+        </div>
+      </div>
+
+      <!-- Card 4 — offset-lg-2 demo -->
+      <div class="col-12 col-md-6 col-lg-4 offset-lg-2 fade-up">
+        <div class="proj-card" data-bs-toggle="modal" data-bs-target="#projModal" data-title="Sentiment Analysis Tool" data-icon="💬" data-desc="A Python-based NLP tool that analyses text sentiment (positive/negative/neutral) using TextBlob and VADER, served as a mini Flask web app." data-tech="Python, TextBlob, VADER, Flask, HTML/CSS">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#2e0a1a,#1a1030)">💬</div>
+          <div class="card-body p-3">
+            <span class="sk-badge sk-v mb-2" style="font-size:.68rem">NLP / AI</span>
+            <div class="proj-title">Sentiment Analysis Tool</div>
+            <p style="color:var(--muted);font-size:.84rem;line-height:1.7">NLP-based sentiment analyser using Python TextBlob &amp; Flask.</p>
+            <div class="mt-2"><span class="sk-badge sk-v" style="font-size:.68rem">Python</span><span class="sk-badge sk-v" style="font-size:.68rem">NLP</span><span class="sk-badge sk-r" style="font-size:.68rem">Flask</span></div>
+          </div>
+          <div class="px-3 pb-3"><small style="color:var(--rose-lt)"><i class="bi bi-eye me-1"></i>Click for details</small></div>
+        </div>
+      </div>
+
+      <!-- Secret card — jQuery reveal -->
+      <div class="col-12 col-md-6 col-lg-4 fade-up">
+        <div class="proj-card" id="secretCard">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#1a0f3c,#2e0a2e)">✨</div>
+          <div class="card-body p-3">
+            <span class="sk-badge sk-r mb-2" style="font-size:.68rem">Coming Soon</span>
+            <div class="proj-title">Secret Project</div>
+            <p style="color:var(--muted);font-size:.84rem;line-height:1.7">Something exciting in the works. Click to peek!</p>
+          </div>
+          <div class="px-3 pb-3">
+            <button class="btn btn-outline-rose btn-sm w-100" id="revealBtn"><i class="bi bi-eye-slash me-1"></i>Reveal Preview</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <!-- jQuery show/hide -->
+    <div id="secretReveal" class="mt-4 p-4 rounded d-none text-center" style="border:1px dashed rgba(244,63,138,.4);background:rgba(244,63,138,.05)">
+      <h5 style="font-family:'Syne',sans-serif;color:var(--rose-lt)">🧠 AI Chatbot for Students</h5>
+      <p style="color:var(--muted)">An AI-powered chatbot that answers college-related questions using a fine-tuned NLP model.</p>
+      <span class="sk-badge sk-v">Python</span><span class="sk-badge sk-v">Transformers</span><span class="sk-badge sk-r">Flask</span><span class="sk-badge sk-t">React</span>
+    </div>
+  </div>
+</section>
+
+<!-- Project Modal -->
+<div class="modal fade" id="projModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modalTitle">Project Details</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-4">
+        <div class="text-center mb-3" id="modalIcon" style="font-size:4rem"></div>
+        <p id="modalDesc" style="color:var(--muted);line-height:1.85"></p>
+        <hr style="border-color:rgba(255,255,255,.07)">
+        <strong style="color:var(--rose-lt)"><i class="bi bi-tools me-2"></i>Tech Stack:</strong>
+        <div class="mt-2" id="modalTech"></div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline-rose" data-bs-dismiss="modal">Close</button>
+        <button class="btn btn-rose"><i class="bi bi-github me-2"></i>GitHub</button>
+        <button class="btn btn-rose"><i class="bi bi-box-arrow-up-right me-2"></i>Live Demo</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════ EDUCATION & EXPERIENCE ══════════ -->
+<section id="experience">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <div class="chip">Background</div>
+      <h2 class="sec-title">Education &amp; Achievements</h2>
+      <div class="divider mx-auto"></div>
+    </div>
+    <div class="row g-5">
+
+      <!-- Tables -->
+      <div class="col-12 col-lg-7 fade-up">
+        <h5 class="mb-3" style="color:var(--rose-lt);font-weight:700;"><i class="bi bi-table me-2"></i>Academic Record</h5>
+        <div class="table-responsive rounded overflow-hidden glass">
+          <table class="table tbl-custom table-hover mb-0">
+            <thead><tr><th><i class="bi bi-building me-1"></i>Institution</th><th><i class="bi bi-journal me-1"></i>Course</th><th><i class="bi bi-calendar3 me-1"></i>Year</th><th><i class="bi bi-trophy me-1"></i>Grade</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Your Engineering College</strong></td><td>B.Tech CSE</td><td>2023–2027</td><td><span class="sk-badge sk-r" style="font-size:.7rem">Pursuing</span></td></tr>
+              <tr><td><strong>Your Junior College</strong></td><td>Intermediate (MPC)</td><td>2021–2023</td><td><span class="sk-badge sk-t" style="font-size:.7rem">92%</span></td></tr>
+              <tr><td><strong>Your High School</strong></td><td>SSC (10th Class)</td><td>2020–2021</td><td><span class="sk-badge sk-v" style="font-size:.7rem">95%</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h5 class="mt-4 mb-3" style="color:var(--rose-lt);font-weight:700;"><i class="bi bi-award me-2"></i>Courses &amp; Certifications</h5>
+        <div class="table-responsive rounded overflow-hidden glass">
+          <table class="table tbl-custom table-hover mb-0">
+            <thead><tr><th>Course</th><th>Platform</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Python for Everybody</td><td><span class="sk-badge sk-t" style="font-size:.68rem">Coursera</span></td><td><span class="badge bg-success">Completed</span></td></tr>
+              <tr><td>Web Development Bootcamp</td><td><span class="sk-badge sk-r" style="font-size:.68rem">Udemy</span></td><td><span class="badge bg-success">Completed</span></td></tr>
+              <tr><td>AI For Everyone</td><td><span class="sk-badge sk-v" style="font-size:.68rem">Coursera</span></td><td><span class="badge bg-success">Completed</span></td></tr>
+              <tr><td>Machine Learning Specialization</td><td><span class="sk-badge sk-v" style="font-size:.68rem">Coursera</span></td><td><span class="sk-badge sk-r" style="font-size:.68rem">In Progress</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- List group + images -->
+      <div class="col-12 col-lg-5 fade-up">
+        <h5 class="mb-3" style="color:var(--rose-lt);font-weight:700;"><i class="bi bi-star-fill me-2"></i>Achievements</h5>
+        <div class="list-group rounded overflow-hidden">
+          <div class="list-group-item py-3" style="border-left:3px solid var(--rose)"><div class="fw-bold" style="color:var(--rose-lt)">🏆 Hackathon Participant</div><div class="small" style="color:var(--muted)">Built AI-powered attendance tracker at college hackathon — 2024</div></div>
+          <div class="list-group-item py-3" style="border-left:3px solid var(--violet)"><div class="fw-bold" style="color:var(--violet-lt)">💻 Web Dev Club Member</div><div class="small" style="color:var(--muted)">Active member of the college coding &amp; web development club — 2023</div></div>
+          <div class="list-group-item py-3" style="border-left:3px solid var(--teal)"><div class="fw-bold" style="color:var(--teal)">📜 Python Certification</div><div class="small" style="color:var(--muted)">Python for Everybody — Coursera, completed with distinction — 2024</div></div>
+          <div class="list-group-item py-3" style="border-left:3px solid var(--rose)"><div class="fw-bold" style="color:var(--rose-lt)">🎤 Tech Symposium Speaker</div><div class="small" style="color:var(--muted)">Presented "Future of AI in Education" at college fest — 2024</div></div>
+        </div>
+
+        <!-- Image demos: rounded, circle, thumbnail -->
+        <h5 class="mt-4 mb-3" style="color:var(--rose-lt);font-weight:700;"><i class="bi bi-image me-2"></i>Image Styles</h5>
+        <div class="row g-2">
+          <div class="col-4">
+            <div class="rounded overflow-hidden d-flex align-items-center justify-content-center" style="height:90px;background:linear-gradient(135deg,#2a0a2e,#1a0f3c)"><span style="font-size:2.2rem">🎓</span></div>
+            <div class="text-center mt-1" style="font-size:.7rem;color:var(--muted)">.rounded</div>
+          </div>
+          <div class="col-4 d-flex flex-column align-items-center">
+            <div class="rounded-circle overflow-hidden d-flex align-items-center justify-content-center" style="width:90px;height:90px;background:linear-gradient(135deg,#0a2e1a,#0a1f30)"><span style="font-size:2.2rem">💡</span></div>
+            <div class="text-center mt-1" style="font-size:.7rem;color:var(--muted)">.rounded-circle</div>
+          </div>
+          <div class="col-4">
+            <div class="img-thumbnail d-flex align-items-center justify-content-center" style="height:90px;background:rgba(255,255,255,.03);border-color:rgba(244,63,138,.3)"><span style="font-size:2.2rem">🚀</span></div>
+            <div class="text-center mt-1" style="font-size:.7rem;color:var(--muted)">.img-thumbnail</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════ GALLERY ══════════ -->
+<section id="gallery">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <div class="chip">Visuals</div>
+      <h2 class="sec-title">Project Gallery</h2>
+      <div class="divider mx-auto"></div>
+    </div>
+    <div id="galleryCarousel" class="carousel slide carousel-fade rounded overflow-hidden shadow-lg fade-up" data-bs-ride="carousel" style="border:1px solid var(--border-v)">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="0" class="active" style="background:var(--rose)"></button>
+        <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="1" style="background:var(--rose)"></button>
+        <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="2" style="background:var(--rose)"></button>
+        <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="3" style="background:var(--rose)"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active"><div class="gal-frame" style="background:linear-gradient(135deg,#2a0a2e,#1a0f3c)"><span>🌐</span><div class="gal-cap"><h5>Portfolio Website</h5><p class="small mb-0 d-none d-md-block" style="color:rgba(255,255,255,.7)">Fully responsive portfolio built with Bootstrap 5 &amp; jQuery</p></div></div></div>
+        <div class="carousel-item"><div class="gal-frame" style="background:linear-gradient(135deg,#0f0a2e,#1a0f3c)"><span>🤖</span><div class="gal-cap"><h5>Student Result Predictor</h5><p class="small mb-0 d-none d-md-block" style="color:rgba(255,255,255,.7)">ML model predicting academic performance using Python</p></div></div></div>
+        <div class="carousel-item"><div class="gal-frame" style="background:linear-gradient(135deg,#0a2e1a,#0a1f30)"><span>📝</span><div class="gal-cap"><h5>To-Do List App</h5><p class="small mb-0 d-none d-md-block" style="color:rgba(255,255,255,.7)">Dynamic task manager with jQuery events and local storage</p></div></div></div>
+        <div class="carousel-item"><div class="gal-frame" style="background:linear-gradient(135deg,#2e0a1a,#1a1030)"><span>💬</span><div class="gal-cap"><h5>Sentiment Analysis Tool</h5><p class="small mb-0 d-none d-md-block" style="color:rgba(255,255,255,.7)">NLP-based text sentiment analyser using Python &amp; Flask</p></div></div></div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#galleryCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+      <button class="carousel-control-next" type="button" data-bs-target="#galleryCarousel" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════ FAQ / INTERACTIVE ══════════ -->
+<section id="interactive">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <div class="chip">Quick Answers</div>
+      <h2 class="sec-title">Frequently Asked</h2>
+      <div class="divider mx-auto"></div>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-8 fade-up">
+        <div class="d-flex gap-2 mb-4 flex-wrap">
+          <button class="btn btn-rose btn-sm" id="expandAll"><i class="bi bi-arrows-expand me-1"></i>Expand All</button>
+          <button class="btn btn-outline-rose btn-sm" id="collapseAll"><i class="bi bi-arrows-collapse me-1"></i>Collapse All</button>
+        </div>
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1"><i class="bi bi-question-circle-fill me-2" style="color:var(--rose)"></i>What are you currently studying?</button></h2>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">I am a 2nd-year <strong style="color:var(--rose-lt)">B.Tech Computer Science &amp; Engineering</strong> student. My coursework includes Data Structures, Algorithms, DBMS, Operating Systems, and Computer Networks alongside practical project work.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2"><i class="bi bi-question-circle-fill me-2" style="color:var(--rose)"></i>Why are you interested in AI / ML?</button></h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">I believe <strong style="color:var(--violet-lt)">Artificial Intelligence and Machine Learning</strong> are the most transformative technologies of our era. From healthcare to education to climate change, AI has the power to solve previously impossible problems — and I want to be part of that journey.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3"><i class="bi bi-question-circle-fill me-2" style="color:var(--rose)"></i>Are you open to internships?</button></h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Yes! I am actively looking for <strong style="color:var(--teal)">internship opportunities</strong> in Web Development, AI/ML, or Data Science. I'm eager to learn and contribute. Feel free to reach out via the Contact section!</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4"><i class="bi bi-question-circle-fill me-2" style="color:var(--rose)"></i>What's your learning roadmap?</button></h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Master <strong style="color:var(--rose-lt)">React.js</strong> → Learn <strong style="color:var(--violet-lt)">Deep Learning</strong> with TensorFlow → Build a full-stack <strong style="color:var(--teal)">AI-powered web app</strong> → Contribute to open source → Land a great internship! 🚀</div></div>
+          </div>
+        </div>
+        <!-- Standalone collapse -->
+        <div class="mt-4">
+          <button class="btn btn-outline-rose w-100" type="button" data-bs-toggle="collapse" data-bs-target="#extraCollapse"><i class="bi bi-chevron-down me-2"></i>Show My Goals &amp; Hobbies</button>
+          <div class="collapse mt-3" id="extraCollapse">
+            <div class="p-4 rounded" style="background:rgba(244,63,138,.06);border:1px dashed rgba(244,63,138,.3)">
+              <div class="row g-3">
+                <div class="col-6"><h6 style="color:var(--rose-lt);font-family:'Syne',sans-serif">🎯 Goals</h6><ul class="small list-unstyled" style="color:var(--muted)"><li class="mb-1">✅ Get AI/ML internship</li><li class="mb-1">✅ Build 10 projects</li><li class="mb-1">✅ Crack GATE CSE</li><li>✅ Contribute to open source</li></ul></div>
+                <div class="col-6"><h6 style="color:var(--violet-lt);font-family:'Syne',sans-serif">🎨 Hobbies</h6><ul class="small list-unstyled" style="color:var(--muted)"><li class="mb-1">📚 Reading tech blogs</li><li class="mb-1">🎵 Music &amp; Dance</li><li class="mb-1">🧩 Problem solving</li><li>🎮 Puzzle games</li></ul></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════ CONTACT ══════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <div class="chip">Let's Connect</div>
+      <h2 class="sec-title">Get In Touch</h2>
+      <div class="divider mx-auto"></div>
+    </div>
+    <div class="row g-5">
+      <!-- Info -->
+      <div class="col-12 col-md-4 fade-up">
+        <h5 class="mb-4" style="color:var(--rose-lt);font-weight:700;">Contact Details</h5>
+        <ul class="list-unstyled">
+          <li class="mb-3 d-flex align-items-start gap-3"><div class="flex-shrink-0" style="width:42px;height:42px;border-radius:50%;background:rgba(244,63,138,.2);border:1px solid var(--border);display:flex;align-items:center;justify-content:center"><i class="bi bi-envelope-fill" style="color:var(--rose)"></i></div><div><div class="small fw-bold">Email</div><div class="small" style="color:var(--muted)">srivaishnavi@example.com</div></div></li>
+          <li class="mb-3 d-flex align-items-start gap-3"><div class="flex-shrink-0" style="width:42px;height:42px;border-radius:50%;background:rgba(139,92,246,.2);border:1px solid var(--border-v);display:flex;align-items:center;justify-content:center"><i class="bi bi-linkedin" style="color:var(--violet-lt)"></i></div><div><div class="small fw-bold">LinkedIn</div><div class="small" style="color:var(--muted)">linkedin.com/in/srivaishnavi</div></div></li>
+          <li class="mb-3 d-flex align-items-start gap-3"><div class="flex-shrink-0" style="width:42px;height:42px;border-radius:50%;background:rgba(45,212,191,.15);border:1px solid rgba(45,212,191,.25);display:flex;align-items:center;justify-content:center"><i class="bi bi-github" style="color:var(--teal)"></i></div><div><div class="small fw-bold">GitHub</div><div class="small" style="color:var(--muted)">github.com/srivaishnavi</div></div></li>
+          <li class="d-flex align-items-start gap-3"><div class="flex-shrink-0" style="width:42px;height:42px;border-radius:50%;background:rgba(244,63,138,.15);border:1px solid var(--border);display:flex;align-items:center;justify-content:center"><i class="bi bi-geo-alt-fill" style="color:var(--rose)"></i></div><div><div class="small fw-bold">Location</div><div class="small" style="color:var(--muted)">Andhra Pradesh, India</div></div></li>
+        </ul>
+        <!-- Hover card jQuery demo -->
+        <div id="hoverCard" class="p-3 rounded text-center mt-4" style="background:rgba(244,63,138,.08);border:1px solid var(--border);cursor:pointer;transition:all .3s">
+          <i class="bi bi-hand-thumbs-up-fill fs-4" style="color:var(--rose)"></i>
+          <p class="small mb-0 mt-1" style="color:var(--muted)">Hover over me! 😊</p>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="col-12 col-md-8 fade-up">
+        <div id="formSuccess" class="alert alert-rose d-flex align-items-center gap-2 mb-3" style="display:none!important">
+          <i class="bi bi-check-circle-fill fs-5 flex-shrink-0"></i>
+          <div class="small"><strong>Message sent!</strong> I'll reply within 24 hours. Thank you! 🎉</div>
+        </div>
+        <div class="glass p-4 p-lg-5">
+          <div class="row g-3">
+            <!-- Text -->
+            <div class="col-12 col-md-6">
+              <label class="form-label">Full Name <span style="color:var(--rose)">*</span></label>
+              <div class="input-group"><span class="input-group-text"><i class="bi bi-person-fill"></i></span><input type="text" class="form-control" id="nameInput" placeholder="Your full name"><div class="valid-feedback">Looks good!</div><div class="invalid-feedback">Please enter your name.</div></div>
+            </div>
+            <!-- Email -->
+            <div class="col-12 col-md-6">
+              <label class="form-label">Email Address <span style="color:var(--rose)">*</span></label>
+              <div class="input-group"><span class="input-group-text"><i class="bi bi-envelope-fill"></i></span><input type="email" class="form-control" id="emailInput" placeholder="you@example.com"><div class="invalid-feedback">Enter a valid email.</div></div>
+            </div>
+            <!-- Password -->
+            <div class="col-12 col-md-6">
+              <label class="form-label">Password <span class="sk-badge sk-t ms-1" style="font-size:.6rem;padding:2px 8px">Demo</span></label>
+              <div class="input-group"><span class="input-group-text"><i class="bi bi-lock-fill"></i></span><input type="password" class="form-control" id="pwdInput" placeholder="••••••••"><button class="btn" id="togglePwd" style="background:rgba(244,63,138,.18);border:1.5px solid rgba(139,92,246,.25);color:var(--rose-lt)"><i class="bi bi-eye" id="eyeIcon"></i></button></div>
+            </div>
+            <!-- Select -->
+            <div class="col-12 col-md-6">
+              <label class="form-label">Purpose <span style="color:var(--rose)">*</span></label>
+              <div class="input-group"><span class="input-group-text"><i class="bi bi-briefcase-fill"></i></span><select class="form-select" id="purposeSelect"><option value="">Select a purpose…</option><option>Internship Offer</option><option>Project Collaboration</option><option>Freelance Work</option><option>Mentorship</option><option>Just saying Hi!</option></select></div>
+            </div>
+            <!-- Textarea -->
+            <div class="col-12">
+              <label class="form-label">Message <span style="color:var(--rose)">*</span></label>
+              <textarea class="form-control" id="msgInput" rows="4" placeholder="Tell me about your idea, project or opportunity…"></textarea>
+              <div class="invalid-feedback">Please enter a message.</div>
+            </div>
+            <!-- Radio -->
+            <div class="col-12 col-md-6">
+              <label class="form-label d-block">Preferred Contact Method</label>
+              <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="cMethod" id="byEmail" value="email" checked><label class="form-check-label" for="byEmail" style="color:var(--muted)"><i class="bi bi-envelope me-1" style="color:var(--rose)"></i>Email</label></div>
+              <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="cMethod" id="byLI" value="linkedin"><label class="form-check-label" for="byLI" style="color:var(--muted)"><i class="bi bi-linkedin me-1" style="color:var(--violet-lt)"></i>LinkedIn</label></div>
+              <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="cMethod" id="byGH" value="github"><label class="form-check-label" for="byGH" style="color:var(--muted)"><i class="bi bi-github me-1" style="color:var(--teal)"></i>GitHub</label></div>
+            </div>
+            <!-- Checkboxes -->
+            <div class="col-12 col-md-6">
+              <label class="form-label d-block">I'm open to</label>
+              <div class="form-check form-check-inline"><input class="form-check-input" type="checkbox" id="chk1" checked><label class="form-check-label" for="chk1" style="color:var(--muted)">Internship</label></div>
+              <div class="form-check form-check-inline"><input class="form-check-input" type="checkbox" id="chk2"><label class="form-check-label" for="chk2" style="color:var(--muted)">Freelance</label></div>
+              <div class="form-check form-check-inline"><input class="form-check-input" type="checkbox" id="chk3"><label class="form-check-label" for="chk3" style="color:var(--muted)">Collab</label></div>
+            </div>
+            <!-- Buttons -->
+            <div class="col-12 d-flex gap-3 flex-wrap">
+              <button class="btn btn-rose px-4" id="submitBtn"><i class="bi bi-send-fill me-2"></i>Send Message</button>
+              <button class="btn btn-outline-rose" id="clearBtn"><i class="bi bi-x-circle me-1"></i>Clear</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="container">
+    <div class="row g-4 pb-4">
+      <div class="col-12 col-md-4">
+        <h5 style="font-family:'Syne',sans-serif;font-size:1.5rem;background:linear-gradient(135deg,var(--rose),var(--violet-lt));-webkit-background-clip:text;-webkit-text-fill-color:transparent;">K. Sri Vaishnavi</h5>
+        <p class="small mt-2" style="line-height:1.8;color:var(--muted)">CSE B.Tech 2nd Year · Web Developer &amp; AI/ML Enthusiast.<br>Building skills, building dreams. 🌟</p>
+        <div class="mt-3">
+          <a href="#" class="social-btn"><i class="bi bi-github"></i></a>
+          <a href="#" class="social-btn"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="bi bi-envelope-fill"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-md-2 offset-md-1">
+        <h6 class="text-uppercase mb-3" style="letter-spacing:2px;font-size:.72rem;color:var(--rose-lt);font-weight:700;">Navigate</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-2"><a href="#home" style="color:var(--muted)">Home</a></li>
+          <li class="mb-2"><a href="#about" style="color:var(--muted)">About</a></li>
+          <li class="mb-2"><a href="#skills" style="color:var(--muted)">Skills</a></li>
+          <li class="mb-2"><a href="#projects" style="color:var(--muted)">Projects</a></li>
+          <li><a href="#contact" style="color:var(--muted)">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <h6 class="text-uppercase mb-3" style="letter-spacing:2px;font-size:.72rem;color:var(--rose-lt);font-weight:700;">Skills</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-2" style="color:var(--muted)">Web Development</li>
+          <li class="mb-2" style="color:var(--muted)">Python</li>
+          <li class="mb-2" style="color:var(--muted)">AI / ML</li>
+          <li class="mb-2" style="color:var(--muted)">Data Analysis</li>
+          <li style="color:var(--muted)">Bootstrap 5</li>
+        </ul>
+      </div>
+      <div class="col-12 col-md-3">
+        <h6 class="text-uppercase mb-3" style="letter-spacing:2px;font-size:.72rem;color:var(--rose-lt);font-weight:700;">Status</h6>
+        <div class="p-3 rounded glass">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <span style="width:8px;height:8px;border-radius:50%;background:var(--teal);animation:blink 1.4s infinite;display:inline-block;"></span>
+            <span class="small" style="color:var(--teal);font-weight:600;">Open to Work</span>
+          </div>
+          <div class="small" style="color:var(--muted)">📚 B.Tech CSE — 2nd Year<br>🔍 Seeking internship in AI/ML or Web Dev<br>📍 Andhra Pradesh, India</div>
+        </div>
+      </div>
+    </div>
+    <hr style="border-color:rgba(244,63,138,.12)">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center py-2 small gap-2" style="color:var(--muted)">
+      <span>© 2025 K. Sri Vaishnavi · All rights reserved.</span>
+      <span>Made with <i class="bi bi-heart-fill mx-1" style="color:var(--rose)"></i> using <span style="color:var(--rose-lt)">Bootstrap 5</span> &amp; <span style="color:var(--violet-lt)">jQuery</span></span>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTop"><i class="bi bi-arrow-up-short" style="font-size:1.4rem"></i></button>
+
+<!-- ══════════ SCRIPTS ══════════ -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
